@@ -1,5 +1,8 @@
 n = int(input("Enter your age: "))
-if n >= 10 and n <= 20:
-    print("You have passed the age check.")
+if n >= 10:
+    if n <= 20:
+        print("You passed the age check.")
+    else:
+        print("You are too old.")
 else:
-    print("You have not passed the age check.")
+    print("You are not old enough.")

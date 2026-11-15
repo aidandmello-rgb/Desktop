@@ -9,3 +9,7 @@ print(L2)
 print(L3)
 print(L4)
 print(L1[::-1])
+L5=[1,2,3,4,5,6,7,8,9,10]
+print(L5[0])
+L5[5]=10
+print(L5)
