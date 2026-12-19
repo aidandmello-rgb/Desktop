@@ -9,3 +9,4 @@ if sum == n:
     print(n, "is an armstrong number")
 else:
     print(n, "is not an armstrong number")
+    
